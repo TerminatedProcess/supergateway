@@ -1,0 +1,3 @@
+# supergateway fork — stdio→Streamable HTTP bridge (used by email-mcp.service :3110)
+alias sgb "npm ci --ignore-scripts; and npm run build"
+# sync from upstream: gitupdate (global fish function)
